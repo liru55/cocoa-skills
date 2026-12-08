@@ -3,7 +3,9 @@
 This repository is a collection of agent skills. It is **not** covered by a
 single license: third-party skills remain under their original licenses, and
 each such skill folder carries the corresponding `LICENSE` file. The skills
-listed under "Original skills" below are the repository author's own work.
+listed under "Original skills" below are the repository author's own work
+and are licensed under the repository's own license at the repository root
+(see "Original skills").
 
 ## Third-party skills
 
@@ -66,6 +68,10 @@ repository author, written for this environment:
 `makefun_submission_reporting`, `nocturne_end_state_verification`,
 `paid_service_preflight_check`, `x_post_fetch`.
 
-No license is granted for these original skills at this time; all rights
-are reserved by the author unless a `LICENSE` file in the skill folder
-states otherwise.
+The original skills listed above are licensed under the repository's own
+license, provided at the repository root: an MIT-based license with an
+additional non-endorsement clause. The Japanese text (`LICENSE.ja.md`) is
+the authoritative version. The English (`LICENSE.en.md`), Russian
+(`LICENSE.ru.md`), Korean (`LICENSE.ko.md`), German (`LICENSE.de.md`) and
+Chinese (`LICENSE.zh.md`) texts are reference translations; in case of any
+discrepancy, the Japanese version prevails.
