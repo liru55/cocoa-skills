@@ -1,0 +1,5 @@
+name: yomiyasu
+title: Yomiyasu — Faithful Japanese Proofreading
+description: Proofread AI-generated Japanese while strictly preserving meaning (adapted from nanaism/yomiyasu v3.4.0, MIT): restores subject-predicate structure, concretizes metaphor verbs, removes decoration, and never adds facts or changes certainty. Use only when the user names yomiyasu or clearly asks for yomiyasu-style proofreading. Scripts are stdlib-only (yomiyasu_lint.py / yomiyasu_check.py); check state goes to ~/workspace/yomiyasu-state, the bundled hook script is never wired.
+category: Writing
+include_in_prompt: false

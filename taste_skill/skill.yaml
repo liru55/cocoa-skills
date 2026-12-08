@@ -1,0 +1,5 @@
+name: taste_skill
+title: Taste Skill Anti-Slop Frontend Standard
+description: Anti-template design standard for company, landing and product sites, adapted from Leonxlnx/taste-skill (MIT, skill name design-taste-frontend): kind-based page rules (place/product/service/tech), house rules, copy and layout references, and a delivery checklist. Text and references only; the upstream asset kit, checker scripts and auto-gate hook are not imported, so apply the rules manually.
+category: Coding
+include_in_prompt: true

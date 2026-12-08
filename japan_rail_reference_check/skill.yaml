@@ -1,0 +1,8 @@
+name: japan_rail_reference_check
+title: Japan Rail Reference Check
+description: Use the local Wikipedia based Japan rail reference files and count every not yet arrived stop when answering Japanese train route, transfer and platform questions.
+category: Travel and local plans
+include_in_prompt: true
+amends:
+  skill: trip_transport
+  reviewed_revision: 799b19a6eaba0baa0b0a383515c693a9bfdd3d08630a80f6ec1280f0494b9770

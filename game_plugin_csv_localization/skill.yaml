@@ -1,0 +1,5 @@
+name: game_plugin_csv_localization
+title: Localize a Game Plugin CSV
+description: Localize a game plugin CSV into its target language column by learning the blank and terminology rules from reference files, changing no other column.
+category: Work and knowledge
+include_in_prompt: true

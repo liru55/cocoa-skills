@@ -1,0 +1,5 @@
+name: paid_service_preflight_check
+title: Verify a Paid or Free Tier Service Before Recommending It
+description: Verify current price, billing period, lock in, payment method acceptance and free tier terms from the provider before recommending or signing up for a paid or free tier service.
+category: Finance
+include_in_prompt: true

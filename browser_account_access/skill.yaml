@@ -1,0 +1,5 @@
+name: browser_account_access
+title: Access an account in the browser
+description: Reach a web account that has no connector by signing in through the browser with the saved or user-confirmed login so the requested inbox, library or profile can be read.
+category: Privacy
+include_in_prompt: true

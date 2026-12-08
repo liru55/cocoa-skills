@@ -1,0 +1,5 @@
+name: grounded_doc_bot_preflight
+title: Grounded Document Bot Preflight
+description: Run a Japanese aware retrieval, grounding and duplicate event preflight before shipping or changing a document grounded question answering bot.
+category: Work and knowledge
+include_in_prompt: false

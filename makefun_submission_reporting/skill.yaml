@@ -1,0 +1,5 @@
+name: makefun_submission_reporting
+title: Make.fun Submission Confirmation and Reporting
+description: Run a make.fun entry only after the risk check confirmation exists in the session chain the checker reads, report status honestly, and keep claim codes out of chat.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: ff14_term_check
+title: FF14 Term Check Before Translating
+description: Check the local FF14 English-Japanese terminology database before translating or rendering any FF14 term in any conversation, article or translation, so official Japanese names are used instead of literal translations.
+category: Work and knowledge
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: nocturne_end_state_verification
+title: Nocturne End-State Verification
+description: Verify a Nocturne Tools automated action by its observable end state, not by an intermediate signal, so silent hangs and false successes are caught before release.
+category: Work and knowledge
+include_in_prompt: false

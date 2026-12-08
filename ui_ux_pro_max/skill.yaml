@@ -1,0 +1,5 @@
+name: ui_ux_pro_max
+title: UI/UX Pro Max Design Intelligence
+description: Searchable local UI/UX design database adapted from nextlevelbuilder/ui-ux-pro-max-skill (MIT): 51 active styles, 194 product palettes with reasoning profiles, 74 font pairings, 141 UX guidelines, chart and stack guidance, queried via a bundled stdlib-only Python search over CSV data. Use for visual-direction lookups (style, palette, typography, UX rules) when designing or reviewing interfaces; generation still starts from frontend_design.
+category: Coding
+include_in_prompt: true

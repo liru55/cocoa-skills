@@ -1,0 +1,5 @@
+name: baseline_ui
+title: Baseline UI Deslop and Polish Pass
+description: Polish pass adapted from ibelick/ui-skills baseline-ui (MIT): opinionated MUST/NEVER rules for spacing, hierarchy, typography, interaction states, layout and design slop, applied after frontend_design. Upstream Tailwind/React stack mandates are scoped to projects that use that stack; vanilla HTML and Muse widgets translate the intent.
+category: Coding
+include_in_prompt: true

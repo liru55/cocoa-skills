@@ -1,0 +1,5 @@
+name: impeccable
+title: Impeccable Design Playbooks
+description: Design-work playbook set adapted from pbakaus/impeccable (Apache-2.0, v4.12.1): modes (Persuade/Operate/Read/Experience) and 25 command playbooks for shaping, critiquing, auditing, polishing and refining frontend interfaces, bundled as reference text. The upstream engine binary/launcher is not imported; follow the playbooks as procedures with Muse's own tools.
+category: Coding
+include_in_prompt: true

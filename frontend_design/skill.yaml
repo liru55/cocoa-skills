@@ -1,0 +1,5 @@
+name: frontend_design
+title: Distinctive, Intentional Frontend Design
+description: Design discipline adapted from Anthropic's official frontend-design skill (Apache-2.0): ground the design in its subject, plan a color/type/layout token system, critique the plan against generic AI defaults (cream+terracotta, SaaS-card kit, template chrome) before building, spend boldness in one place, then QA with web_design_guidelines.
+category: Coding
+include_in_prompt: true

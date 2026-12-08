@@ -1,0 +1,5 @@
+name: makefun_entry
+title: Enter make.fun Competitions With a Passing Transcript Bundle
+description: A make.fun entry playbook: the continuation-bundle fix for thinking_priced (a subagent's Muse usage rows exist only after it completes), automated by ~/workspace/makefun-tools/makefun_bundle.py; covers kit inspection, local grading, redaction, submission and hunt-state recording.
+category: Coding
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: emil_kowalski
+title: Emil Kowalski Design Engineering
+description: Emil Kowalski's design-engineering philosophy adapted from emilkowalski/skills (MIT): the animation decision framework (whether to animate, easing, duration), component feel (press states, popover origin, tooltip timing, clip-path and gesture techniques), plus bundled references for animate, choreograph, review-animations, animation-vocabulary, animation-performance and more. Use for interaction and motion judgment; deep rendering performance stays with fixing_motion_performance.
+category: Coding
+include_in_prompt: true

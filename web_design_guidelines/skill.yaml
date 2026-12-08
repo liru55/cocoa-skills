@@ -1,0 +1,5 @@
+name: web_design_guidelines
+title: Review UI Code Against the Web Interface Guidelines
+description: QA-gate review of UI code against Vercel's bundled Web Interface Guidelines snapshot (100+ rules: accessibility, focus, forms, animation, typography, performance, dark mode, i18n), reported in terse file:line format. Adapted from vercel-labs/agent-skills web-design-guidelines 1.1.0; rules pinned to upstream commit 434b7f9 with verified SHA-256, no network fetch at use time.
+category: Coding
+include_in_prompt: true

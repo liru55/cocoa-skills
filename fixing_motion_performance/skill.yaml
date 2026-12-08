@@ -1,0 +1,5 @@
+name: fixing_motion_performance
+title: Fix Animation Performance Issues
+description: Animation performance ruleset adapted from ibelick/ui-skills fixing-motion-performance (MIT): never-patterns (layout thrash, scroll-driven animation, unstoppable rAF), compositor-first mechanism choice, batched measurement/FLIP, scroll timelines, paint and layer budgets, blur limits, in priority order with concrete fixes.
+category: Coding
+include_in_prompt: true

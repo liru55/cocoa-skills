@@ -1,0 +1,5 @@
+name: fixing_accessibility
+title: Fix Accessibility Issues
+description: Audit-and-fix ruleset adapted from ibelick/ui-skills fixing-accessibility (MIT): accessible names, keyboard access, focus and dialog management, semantics, form errors, announcements, contrast, in priority order, with minimal targeted fixes. Pairs with web_design_guidelines, which reviews and reports rather than fixes.
+category: Coding
+include_in_prompt: true

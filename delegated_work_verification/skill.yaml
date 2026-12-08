@@ -1,0 +1,5 @@
+name: delegated_work_verification
+title: Delegated Work Verification
+description: Verify delegated work by a written result and filesystem evidence before calling it done, and keep long delegated work visible while it runs.
+category: Work and knowledge
+include_in_prompt: false
